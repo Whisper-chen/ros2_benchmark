@@ -1,0 +1,12 @@
+Source: ros-lyrical-ros2-benchmark
+Section: misc
+Priority: optional
+Maintainer: Isaac ROS Maintainers <isaac-ros-maintainers@nvidia.com>
+Build-Depends: debhelper-compat(=13), ros-lyrical-ament-cmake-auto, ros-lyrical-ament-lint-auto <!nocheck>, ros-lyrical-ament-lint-common <!nocheck>, ros-lyrical-rclcpp, ros-lyrical-rclcpp-action, ros-lyrical-rclcpp-components, ros-lyrical-ros2-benchmark-interfaces, ros-lyrical-rosbag2-compression-zstd, ros-lyrical-rosbag2-cpp, ros-lyrical-rosbag2-py, ros-lyrical-std-msgs
+Homepage: https://developer.nvidia.com/isaac-ros-gems/
+Standards-Version: 3.9.2
+
+Package: ros-lyrical-ros2-benchmark
+Architecture: any
+Depends: ${shlibs:Depends}, ${misc:Depends}, ros-lyrical-rclcpp, ros-lyrical-rclcpp-action, ros-lyrical-rclcpp-components, ros-lyrical-ros2-benchmark-interfaces, ros-lyrical-rosbag2-compression-zstd, ros-lyrical-rosbag2-cpp, ros-lyrical-rosbag2-py, ros-lyrical-std-msgs
+Description: Benchmarking framework for ROS 2 graphs
