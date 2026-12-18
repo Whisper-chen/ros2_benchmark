@@ -17,6 +17,7 @@
 
 #include "ros2_benchmark/data_loader_node.hpp"
 
+#include <filesystem>
 #include <fstream>
 #include <sstream>
 #include <iomanip>
@@ -345,8 +346,8 @@ DataLoaderNode::CreateTopicMessageTimestampArrayMessageList(
 
 void DataLoaderNode::OpenRosbagFile()
 {
-  rcpputils::fs::path rosbag_path(rosbag_path_);
-  if (!rosbag_path.exists()) {
+  std::filesystem::path rosbag_path(rosbag_path_);
+  if (!std::filesystem::exists(rosbag_path)) {
     std::stringstream error_msg;
     error_msg << "Could not load a rosbag file. " <<
       "\"" << rosbag_path.string() <<
